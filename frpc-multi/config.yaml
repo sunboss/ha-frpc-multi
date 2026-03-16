@@ -9,20 +9,20 @@ arch:
   - armv7
 init: false
 options:
-  server_addr: "frp.1234r.com"
+  server_addr: "xxx.xxx.com"
   server_port: 7000
-  auth_token: "sunricloud"
+  auth_token: "xxxxxxxx"
   proxies:
     - name: "ha"
       type: "tcp"
-      local_ip: "192.168.1.66"
+      local_ip: "192.168.1.xxx"
       local_port: 8123
-      remote_port: 7002
+      remote_port: 8123
     - name: "openclaw"
       type: "tcp"
-      local_ip: "192.168.1.66"
+      local_ip: "192.168.1.xxx"
       local_port: 18790
-      remote_port: 7003
+      remote_port: 18790
 schema:
   server_addr: str
   server_port: port
